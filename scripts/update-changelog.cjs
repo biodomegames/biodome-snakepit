@@ -67,6 +67,13 @@ if (gitLog === null) {
 	process.exit(0);
 }
 
+function isAttributionLine(line) {
+	const l = line.trim().toLowerCase();
+	if (l.startsWith('co-authored-by:') && (l.includes('claude') || l.includes('anthropic'))) return true;
+	if (l.includes('generated with') && l.includes('claude')) return true;
+	return false;
+}
+
 // Parse the log entries and filter out merge commits and version bumps
 const entries = gitLog.split('\n')
     .reduce((acc, line) => {
@@ -86,6 +93,9 @@ const entries = gitLog.split('\n')
     
             }
         } else if (acc.length > 0) {
+            // Skip AI attribution trailers (e.g. "Co-Authored-By: Claude ... <noreply@anthropic.com>")
+            if (isAttributionLine(line)) return acc;
+
             // Append to the last message if it's a continuation
             acc[acc.length - 1].message += '\n' + line.trim();
         }

@@ -11,28 +11,22 @@
 
 ## 2026-11-23 (monday)
 -  Refit the board camera on resize during game over (fb_toyovcb1a039) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Draw the game over sign in its own layer above the HUD so the anteater can't cover it (fb_toyou48f833c) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 76) -------
 
 ## 2026-11-23 (monday)
 -  AGENTS.md: debug builds for everything, deploy to the main slot only (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 75) -------
 
 ## 2026-11-23 (monday)
 -  Scale the anteater with the board zoom instead of a fixed HUD size (fb_toykcy56b546) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Cap the settled logo by screen height and shrink the lives plate with it, so landscape boards get the room (fb_toykg73a8933) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Free a dock lane as soon as the leaving snake's tail clears it, not when it is off screen (Tobias)
 -  Taps on a free snake were silently dropped while the lane looked empty but was still reserved.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 72) -------
@@ -45,13 +39,9 @@
 -  Tufts are tested by their full leaf area against the lane box and the ant
 -  row (which runs off to the left), and the pit below drops tufts that grow
 -  up into the new pit's lanes.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Stop the video recorder's resize handler from recursing into its own resize event (crash in fb_tot42i68b880 logs) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Fade out the cleared pit's lane lines during the pan to the next level (fb_tot42i68b880) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Put ant life icons on a semi-transparent white rounded plate (fb_tosxlkf3bb0c) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 -  Bring in starter kit v1: Anima tints, kit version, settings close X, debug menu additions (Tobias)
 -  - FlashTube reads Anima instance tint="#rrggbb" and MovieClip applies it as
 -  the base tint each frame (tint rules still override). init() reuses its
@@ -63,18 +53,15 @@
 -  - Options menu: "FPS extended" toggle; video recorder suppresses the debug
 -  stand-in ads while armed.
 -  - postdeploy hook pushes feedback results after deploy.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 ## 2026-11-19 (thursday)
 -  Size ant life icons to match the lane ants' on-screen length (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 70) -------
 
 ## 2026-11-19 (thursday)
 -  Size ant life icons by on-screen height so they stay readable on phones (fb_torcd2d38a61) (Tobias)
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 69) -------
@@ -92,7 +79,6 @@
 -  - FeedbackProbe attaches recent CrashLogger errors.
 -  - Project permission allowlist in .claude/settings.json.
 -  - Art updates in the tiles tube; build bump.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 68) -------
@@ -101,7 +87,6 @@
 -  Reload automatically when a stale cached build is running; include pending build bumps (Tobias)
 -  FeedbackProbe.reloadIfStale(): on biodomegames.com, compare the running build with
 -  changelog.txt (fetched uncached) and reload once at ?b=<newest> if the server is newer.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 67) -------
@@ -109,7 +94,6 @@
 ## 2026-11-18 (wednesday)
 -  Add playtest feedback: options-menu Feedback button, FeedbackProbe state, AGENTS.md section (Tobias)
 -  Includes other pending work-in-progress changes in the working tree.
--  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 
 
 ------- Version 0.5.0 (Build 63) -------
